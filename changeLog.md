@@ -6,6 +6,11 @@
 
 ---
 
+## 2026-07-14 · 문서 인프라 + GitHub 세팅 (feat/picking-v1)
+
+- **무엇을**: 프로젝트 전용 `CLAUDE.md`(엔진·아키텍처 원칙·GDScript 컨벤션, 매 세션 자동 로드), `docs/architecture.md`(코드 조립·시그널 흐름·데이터 계약·**새 시스템 끼워넣는 법**), README 보강(아키텍처 개요·게임 화면·문서 내비게이터 확장) 추가. GitHub 공개 저장소(`logistics-warehouse-game`) 생성 + 첫 PR.
+- **왜**: 핵심 목표가 "시스템을 계속 끼워넣는 것"이라, 그 방법을 문서로 못박아 두면 매번 구조를 다시 파악하는 비용이 사라진다. Steam까지 갈 프로젝트라 원격 백업도 일찍 확보.
+
 ## 2026-07-14 · v1 피킹 슬라이스 코드 (feat/picking-v1)
 
 - **무엇을**: Godot 4 프로젝트 뼈대 + 1인칭 피킹 루프 전체를 코드로 작성. 파일 8개 — `project.godot`(입력맵 7종), `scenes/main.tscn`(최소 씬), `scripts/`(main·player·warehouse_builder·pickable_item·order_manager·hud). 창고(바닥·벽·랙 3열 18슬롯)와 아이템을 전부 절차적 생성, 카메라 레이캐스트 집기, 출고대 제출→다음 주문, 한글 HUD.

@@ -12,6 +12,9 @@
 - ✅ git 초기화 + 추적 문서 3종 + 학습 노트 골격
 - ✅ Godot 프로젝트 뼈대 (`project.godot`, 입력맵, 메인 씬)
 - ✅ Godot 4 설치 후 첫 실행 확인 — Godot 4.7에서 정상 실행 (창고·조명·HUD·주문발행·조작 OK, 에러 0)
+- ✅ 문서 인프라 — 프로젝트 `CLAUDE.md` · [docs/architecture.md](docs/architecture.md) · README 보강
+- 🔜 GitHub 원격 세팅(Public `logistics-warehouse-game`) + `feat/picking-v1` 첫 PR
+- 🔜 v1 피킹 루프 **전체 완주** 검증 (E 집기 → F 제출 → 다음 주문) — 사용자 실행
 
 ## 1. v1 — 피킹 루프 (이거 하나가 제대로 돌아가는 게 목표)
 
