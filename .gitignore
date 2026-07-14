@@ -18,5 +18,8 @@ Thumbs.db
 # ── 글로벌 규칙 (T-026): PowerShell 5.1 한글 커밋 메시지 임시파일 ──
 .commit-msg-tmp
 
+# ── Claude Code 머신별 로컬 설정 (개발자마다 다름) ──
+.claude/settings.local.json
+
 # ── 스크래치 ─────────────────────────────────────────────
 /scratch/
